@@ -1,0 +1,9 @@
+{
+  "result": {
+    "ltp_results": {
+      "NSE-Alpha Test": { "symbol": "A", "ltp": 120.0 },
+      "NSE-Beta Test": { "symbol": "B", "ltp": 150.0 },
+      "BSE-Beta Test": { "symbol": "B", "ltp": 999.0 }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+scratch/
+*.csv
+*.png
+*.jpg
+*.jpeg
+*holdings*.json
+*ltp*.json
+*mf*.json
+!scripts/tests/fixture_*.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+{
+  "result": {
+    "holdings": [
+      {
+        "trading_symbol": "A",
+        "title": "Alpha Test Ltd",
+        "quantity": 10.0,
+        "average_price": 100.0,
+        "p&l": "200",
+        "p&l_percent": "20.00%"
+      },
+      {
+        "trading_symbol": "B",
+        "title": "Beta Test Ltd",
+        "quantity": 5.0,
+        "average_price": 200.0,
+        "p&l": "-250",
+        "p&l_percent": "-25.00%"
+      },
+      {
+        "trading_symbol": "C",
+        "title": "Gamma Micro Ltd",
+        "quantity": 1.0,
+        "average_price": 50.0,
+        "p&l": "0",
+        "p&l_percent": "0.00%"
+      }
+    ]
+  }
+}
